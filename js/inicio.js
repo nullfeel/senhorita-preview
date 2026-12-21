@@ -67,8 +67,8 @@ function iniciar({ catalogo, ajustes }) {
   function abertura() {
     let nova = true; try { nova = !sessionStorage.getItem('senhorita.entrou'); sessionStorage.setItem('senhorita.entrou', '1'); } catch { /* aba anônima */ }
     if (!nova) return;
-    const foto = $('.palco img'), entra = [anima(foto, [{ transform: 'scale(1.06)' }, { transform: 'none' }], { duration: 1200, fill: 'backwards' }),
-      ...['.palco h1', '.palco .bt'].map((s, i) => anima($(s), [{ opacity: 0, transform: 'translateY(22px)' }, { opacity: 1, transform: 'none' }], { duration: 800, delay: 120 + i * 110, fill: 'backwards' }))].filter(Boolean);
+    const foto = $('.palco img'), entra = [anima(foto, [{ transform: 'scale(1.06)' }, { transform: 'none' }], { duration: 2400, fill: 'backwards' }),
+      ...['.palco h1', '.palco .bt'].map((s, i) => anima($(s), [{ opacity: 0, transform: 'translateY(22px)' }, { opacity: 1, transform: 'none' }], { duration: 1300, delay: 250 + i * 220, fill: 'backwards' }))].filter(Boolean);
     entra.forEach(a => a.pause()); pronta(foto).then(() => entra.forEach(a => a.play()));
   }
 }
@@ -81,7 +81,7 @@ function assentaFotos() {
     olho.unobserve(e); const i = $('img', e); if (i) await pronta(i);
     e.assenta.play();
   }), { threshold: .12 });
-  const poe = (e, alvo, transform) => { e.assenta = anima(alvo, [{ transform }, { transform: 'none' }], { duration: 900, fill: 'backwards' }); if (!e.assenta) return; e.assenta.pause(); olho.observe(e); };
+  const poe = (e, alvo, transform) => { e.assenta = anima(alvo, [{ transform }, { transform: 'none' }], { duration: 1400, fill: 'backwards' }); if (!e.assenta) return; e.assenta.pause(); olho.observe(e); };
   $$('.tipos a,.grade .quadro').forEach(e => poe(e, $('img', e), 'scale(1.1)'));
   $$('.esp6,.msg').forEach(e => poe(e, e, 'translateY(28px)'));
 }

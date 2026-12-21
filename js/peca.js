@@ -34,7 +34,7 @@ function ligar(peca, { pecas, tons }, { lojas }, sacola) {
     nova.loading = 'eager'; await Promise.race([nova.decode().catch(() => {}), new Promise(r => setTimeout(r, 1500))]);
     if (vez !== pedida) return;
     const velha = imgs[onde()]; if (velha !== nova) nova.parentElement.style.backgroundImage = `url("${velha.currentSrc || velha.src}")`;
-    gal.scrollTo({ left: n * passo(), behavior: 'instant' }); anima(nova, [{ opacity: 0 }, { opacity: 1 }], { duration: 320, easing: 'ease' });
+    gal.scrollTo({ left: n * passo(), behavior: 'instant' }); anima(nova, [{ opacity: 0 }, { opacity: 1 }], { duration: 480, easing: 'ease' });
     setTimeout(() => { nova.parentElement.style.backgroundImage = ''; }, 360);
   };
   const marca = () => { const n = onde(); $$('.minis button', caixa).forEach((b, i) => i === n ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')); if (N > 1) $('.onde', caixa).textContent = `Foto ${n + 1} de ${N}`; };
@@ -73,7 +73,7 @@ function ligar(peca, { pecas, tons }, { lojas }, sacola) {
     } else if (b.dataset.t) {
       e.tam = b.dataset.t; desenha(); $(`[data-t="${CSS.escape(e.tam)}"]`, el).focus({ preventScroll: true });
     } else if (b.matches('.poe')) {
-      if (peca.tamanhos.length && !e.tam) { desenha(true); anima($('.falta .ops', el), [{ opacity: .4, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 240 }); return $('.falta', el).scrollIntoView({ block: 'start', behavior: suave }); }
+      if (peca.tamanhos.length && !e.tam) { desenha(true); anima($('.falta .ops', el), [{ opacity: .4, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 360 }); return $('.falta', el).scrollIntoView({ block: 'start', behavior: suave }); }
       sacola.por({ slug: peca.slug, cor: e.cor, tam: e.tam, qtd: 1, preco: precoDe(peca, e.cor, e.tam) });
       desenha(); $('.acao .bt', el).focus({ preventScroll: true });
     } else if (b.matches('.acao .claro,.voltar') && document.referrer.startsWith(location.origin) && history.length > 1) {

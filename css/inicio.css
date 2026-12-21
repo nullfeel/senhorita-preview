@@ -8,7 +8,7 @@
 .fatos{border-bottom:1px solid var(--linha);padding:22px var(--m)}.fatos ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1080px;margin:auto}
 .fatos li{display:flex;align-items:center;justify-content:center;gap:12px;font-size:17px}.fatos svg{flex:none;width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .tipos,.novas,.acess,.baixou{padding:clamp(52px,6vw,88px) var(--m) 0}:is(.tipos,.novas,.acess,.baixou) h2{margin-bottom:clamp(28px,3vw,44px)}.fatos ul,.tipos ul,.lj ul{list-style:none;padding:0}
-.tipos ul{display:flex;gap:10px;height:clamp(380px,56svh,560px)}.tipos li{flex:1 1 0;min-width:0;transition:flex-grow .5s var(--sai)}
+.tipos ul{display:flex;gap:10px;height:clamp(380px,56svh,560px)}.tipos li{flex:1 1 0;min-width:0;transition:flex-grow .8s var(--sai)}
 .tipos a{display:block;position:relative;height:100%;overflow:hidden;color:var(--foto-letra)}.tipos img{position:absolute;inset:0}.tipos a::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,var(--foto-sombra))}
 .tipos span{position:absolute;z-index:1;left:16px;right:8px;bottom:12px;font:400 clamp(23px,1.9vw,32px)/1.1 var(--titulo)}.tipos small{display:block;font:500 16px/1.4 var(--texto)}
 

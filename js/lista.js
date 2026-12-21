@@ -63,7 +63,7 @@ function iniciar({ pecas, tons }, novidades) {
   function muda(novo, trocaEndereco = false) {
     f = { ...f, ...novo };
     history[trocaEndereco ? 'replaceState' : 'pushState'](null, '', endereco(f)); desenha();
-    if (!trocaEndereco) anima($('.grade'), [{ opacity: .35 }, { opacity: 1 }], { duration: 200 }); // digitando na busca, não
+    if (!trocaEndereco) anima($('.grade'), [{ opacity: .35 }, { opacity: 1 }], { duration: 320 }); // digitando na busca, não
     const topo = $('.lista').getBoundingClientRect().top + scrollY; // quem filtrou lá embaixo vê o resultado do começo
     if (scrollY > topo + 200) scrollTo({ top: topo, behavior: 'instant' });
   }

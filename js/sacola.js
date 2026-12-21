@@ -88,7 +88,7 @@ ${f.entrega === 'receber' ? `<div class="campo"><label for="cep">CEP de entrega<
   function sobe(n, tira) {
     const blocos = () => $$('.it,.esc,.campo', ds), antes = blocos().filter((_, i) => i !== n).map(b => b.getBoundingClientRect().top);
     tira();
-    blocos().forEach((b, i) => { const dy = antes[i] - b.getBoundingClientRect().top; if (i >= n && dy) anima(b, [{ transform: `translateY(${dy}px)` }, { transform: 'none' }], { duration: 220 }); });
+    blocos().forEach((b, i) => { const dy = antes[i] - b.getBoundingClientRect().top; if (i >= n && dy) anima(b, [{ transform: `translateY(${dy}px)` }, { transform: 'none' }], { duration: 340 }); });
   }
   ds.addEventListener('click', e => {
     const t = e.target.closest('button,a'), d = t?.dataset;
@@ -120,7 +120,7 @@ ${f.entrega === 'receber' ? `<div class="campo"><label for="cep">CEP de entrega<
   }
   ds.addEventListener('change', e => {
     if (e.target.name === 'lj') { f.loja = +e.target.value; try { armazem().setItem(LOJA, ajustes.lojas[f.loja].nome); } catch { /* fica só nesta página */ } desenha(`[name=lj][value="${f.loja}"]`); }
-    if (e.target.name === 'md') { f.entrega = e.target.value; erroCep = false; desenha(`[name=md][value="${f.entrega}"]`); anima($('#cep', ds)?.parentElement, [{ opacity: 0, transform: 'translateY(-6px)' }, { opacity: 1, transform: 'none' }], { duration: 200 }); }
+    if (e.target.name === 'md') { f.entrega = e.target.value; erroCep = false; desenha(`[name=md][value="${f.entrega}"]`); anima($('#cep', ds)?.parentElement, [{ opacity: 0, transform: 'translateY(-6px)' }, { opacity: 1, transform: 'none' }], { duration: 320 }); }
   });
   ds.addEventListener('input', e => {
     if (e.target.id !== 'cep' && e.target.id !== 'nome') return;

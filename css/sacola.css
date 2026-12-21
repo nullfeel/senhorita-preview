@@ -21,9 +21,9 @@ dialog[open]{transition:transform .32s var(--sai),opacity .25s;transform:none;op
 @media(hover:hover) and (pointer:fine){.fim6 .bt:hover{background:var(--zap-forte)}.it .mx button:not(.link):hover:enabled{background:var(--realce)}}
 @media(max-width:345px){.it .mx{gap:0}.it output{min-width:24px}.it .link{min-width:44px;padding:0}}
 /* fecham pelo caminho em que abriram, mais depressa; navegador antigo só fecha */
-dialog{transition:transform .22s var(--sai),opacity .2s,display .22s allow-discrete,overlay .22s allow-discrete}
+dialog{transition:transform .3s var(--sai),opacity .26s,display .3s allow-discrete,overlay .3s allow-discrete}dialog[open]{transition-duration:.48s,.4s,.48s,.48s}
 dialog:not([open]){opacity:0;pointer-events:none}
-dialog::backdrop{opacity:0;transition:opacity .22s,display .22s allow-discrete,overlay .22s allow-discrete}dialog[open]::backdrop{opacity:1}
+dialog::backdrop{opacity:0;transition:opacity .3s,display .3s allow-discrete,overlay .3s allow-discrete}dialog[open]::backdrop{transition-duration:.48s}dialog[open]::backdrop{opacity:1}
 @starting-style{dialog[open]::backdrop{opacity:0}}
 @media(min-width:1001px){#ds:not([open]){transform:translateX(60px)}}
 @media(max-width:1000px){:is(.folha,#ds):not([open]){transform:translateY(100%);opacity:1}@starting-style{.folha[open],#ds[open]{transform:translateY(100%);opacity:1}}}
