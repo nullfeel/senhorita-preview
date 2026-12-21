@@ -55,12 +55,13 @@ export function cepValido(texto) {
   return n.length === 8 && !/^0+$/.test(n) ? `${n.slice(0, 5)}-${n.slice(5)}` : null;
 }
 
-export function mensagem({ itens, pecas, loja, entrega, cep, nome, origem }) {
+export function mensagem({ itens, pecas, loja, entrega, cep, frete = null, lugar = '', nome, origem }) {
   const linhas = itens.map(i => {
     const p = achar(pecas, i.slug);
     return `${i.qtd}x ${[p.nome, detalhe(i, p)].filter(Boolean).join(', ')}: ${real(i.preco * i.qtd)}\n${origem}/produtos/${p.slug}/`;
   });
-  const fim = [`Total das peças: ${real(total(itens))}`, uma(nome) && `Nome: ${uma(nome)}`,
-    entrega === 'receber' ? `Receber em casa, CEP ${cep} (frete a combinar)` : `Vou retirar na ${loja.nome}`];
+  const casa = entrega === 'receber', temFrete = casa && frete !== null;
+  const fim = [`Total das peças: ${real(total(itens))}`, temFrete && `Frete do motoboy: ${real(frete)}\nTotal com o frete: ${real(total(itens) + frete)}`, uma(nome) && `Nome: ${uma(nome)}`,
+    casa ? `Receber em casa, CEP ${cep}${lugar && `, ${lugar}`}${temFrete ? '' : ' (frete a combinar)'}` : `Vou retirar na ${loja.nome}`];
   return ['Olá, Senhorita! Quero fazer este pedido:', ...linhas, fim.filter(Boolean).join('\n')].join('\n\n');
 }

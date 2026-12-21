@@ -29,6 +29,18 @@
    }
   }
  ],
+ "frete": {
+  "uf": "SP",
+  "motoboy": [
+   { "cidade": "Hortolândia", "bairro": "Jardim Amanda", "valor": 700 },
+   { "cidade": "Hortolândia", "valor": 1500 },
+   { "cidade": "Monte Mor", "bairro": "Jardim Paviotti", "valor": 1000 },
+   { "cidade": "Monte Mor", "bairro": "Centro", "valor": 2000 },
+   { "cidade": "Monte Mor", "valor": 1500 },
+   { "cidade": "Sumaré", "valor": 2500 },
+   { "cidade": "Campinas", "valor": 3000 }
+  ]
+ },
  "instagram": "https://www.instagram.com/senhoritamodaeacessorioss",
  "facebook": "https://www.facebook.com/senhoritamacessorioss",
  "email": "senhoritalojaonline15@gmail.com",

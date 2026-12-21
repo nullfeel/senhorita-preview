@@ -74,7 +74,7 @@ function detalhes(peca) {
   const { itens, textos } = lerDescricao(peca);
   return itens.length + textos.length ? `<div class="det"><h2>Sobre a peça</h2>${itens.length ? `<ul>${itens.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${textos.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : '';
 }
-const receber = (peca, lojas) => temPeca(peca) ? `<div class="det rec"><h2>Como receber</h2><dl><div><dt>Retirar na loja</dt>${lojas.map(l => `<dd>${esc(l.nome)}, ${esc(l.endereco)}</dd>`).join('')}</div><div><dt>Receber em casa</dt><dd>Você manda o CEP no pedido e a loja combina o frete no WhatsApp.</dd></div></dl></div>` : '';
+const receber = (peca, lojas) => temPeca(peca) ? `<div class="det rec"><h2>Como receber</h2><dl><div><dt>Retirar na loja</dt>${lojas.map(l => `<dd>${esc(l.nome)}, ${esc(l.endereco)}</dd>`).join('')}</div><div><dt>Receber em casa</dt><dd>Coloque o CEP na sacola para ver o frete do motoboy. Fora da região, a loja combina com você no WhatsApp.</dd></div></dl></div>` : '';
 
 export function corpoDaPeca(peca, tons, lojas) {
   const e = escolhaInicial(peca), ini = (e.cor && fotoDaCor(peca, e.cor)) ?? peca.capa;
