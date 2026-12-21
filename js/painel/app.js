@@ -13,13 +13,13 @@ function telaInicio() {
   const ps = loja.catalogo.pecas.filter(p => !p.apagada), noSite = ps.filter(p => p.ativa !== false);
   const conta = [[noSite.length, noSite.length === 1 ? 'peça no site' : 'peças no site', '#pecas'], [noSite.filter(esgotada).length, 'esgotadas', '#pecas?ver=esgotadas'],
     [noSite.filter(p => p.de).length, 'em promoção', '#pecas?ver=promocao'], [ps.length - noSite.length, 'escondidas', '#pecas?ver=escondidas']];
-  const faz = [['#peca/nova', 'Colocar peça nova', 'Foto, nome, preço, cores e tamanhos, em uma tela só.'], ['#pecas', 'Marcar o que acabou', 'Na lista, um toque em "Esgotou". Quando chegar de novo, "Voltou".'],
+  const faz = [['#peca/nova', 'Colocar peça nova', 'Foto, nome, preço, cores e tamanhos, em uma tela só.'], ['#pecas', 'Anotar uma venda', 'Na lista, toque em "Vendeu" e escolha a cor e o tamanho. O estoque desce sozinho.'],
     ['#pecas?ver=todas', 'Fazer promoção', 'Na lista, toque em "Promoção" e escreva o preço novo. O antigo aparece riscado.'], ['#vitrine', 'Trocar a abertura do site', 'A frase, o botão e a foto que aparecem primeiro.'],
     ['#loja', 'Lojas, frete e cores', 'Endereços, WhatsApp, valores do motoboy e as cores do site.']];
   tela.innerHTML = `<section class="ini-p"><h1>Olá! Este é o painel da sua loja.</h1><p class="sub">Tudo o que você muda aqui vai para o site. Comece pelo que precisar:</p>
 <ul class="conta">${conta.map(([n, t, h]) => `<li><a href="${h}"><b>${n}</b>${t}</a></li>`).join('')}</ul>
 <h2>O que você quer fazer?</h2><ul class="faz">${faz.map(([h, t, d], i) => `<li><a href="${h}"${i ? '' : ' class="forte"'}><b>${t}</b><span>${d}</span></a></li>`).join('')}</ul>
-<div class="dica"><h2>Como funciona</h2><ol><li><b>Tudo salva na hora</b> e aparece no site. Errou? O aviso embaixo tem "Desfazer".</li><li><b>Peça apagada</b> fica 30 dias na lixeira antes de sumir de vez.</li><li><b>Esconder</b> tira a peça do site sem apagar. Bom para peça que ainda vai chegar.</li><li><b>Para conferir</b>, toque em "Ver o site" no alto.</li></ol></div></section>`;
+<div class="dica"><h2>Como funciona</h2><ol><li><b>Tudo salva na hora</b> e aparece no site. Errou? O aviso embaixo tem "Desfazer".</li><li><b>Peça apagada</b> fica 30 dias na lixeira antes de sumir de vez.</li><li><b>Estoque</b>: com 1 peça o site avisa que é a última; com 0, mostra esgotado.</li><li><b>Esconder</b> tira a peça do site sem apagar. Bom para peça que ainda vai chegar.</li><li><b>Para conferir</b>, toque em "Ver o site" no alto.</li></ol></div></section>`;
 }
 
 const TELAS = { inicio: telaInicio, pecas: telaPecas, peca: telaPeca, vitrine: telaVitrine, loja: telaLoja, lixeira: telaLixeira };

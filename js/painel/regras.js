@@ -20,9 +20,19 @@ export function gerarSlug(nome, existentes = [], sorte = Math.random) {
 // cada cor com cada tamanho; o que já existia guarda o estado e o preço próprio
 export function montarVariacoes(cores, tamanhos, antigas = []) {
   const cs = cores.length ? cores : [null], ts = tamanhos.length ? ordenarTamanhos(tamanhos) : [null];
-  return cs.flatMap(cor => ts.map(tam => antigas.find(v => v.cor === cor && v.tam === tam) ?? { cor, tam, estado: 'tem', preco: null }));
+  return cs.flatMap(cor => ts.map(tam => antigas.find(v => v.cor === cor && v.tam === tam) ?? { cor, tam, estado: 'tem', preco: null, qtd: null }));
 }
 
+// ===== estoque =====
+// A dona escreve quantas tem; o site só vê a etiqueta que sai do número. Sem número, vale a etiqueta que já estava.
+export const estadoDaQtd = q => q == null ? null : q <= 0 ? 'esgotou' : q === 1 ? 'ultima' : 'tem';
+const comQtd = (v, q) => { const qtd = q == null || Number.isNaN(q) ? null : Math.max(0, Math.floor(q)); return { ...v, qtd, estado: estadoDaQtd(qtd) ?? v.estado }; };
+export const definirQtd = (peca, cor, tam, q) => ({ ...peca, variacoes: peca.variacoes.map(v => v.cor === cor && v.tam === tam ? comQtd(v, q) : v) });
+export function vender(peca, cor, tam) {
+  const v = peca.variacoes.find(v => v.cor === cor && v.tam === tam);
+  return v?.qtd > 0 ? definirQtd(peca, cor, tam, v.qtd - 1) : null;
+}
+export const totalEstoque = peca => { const q = peca.variacoes.filter(v => v.qtd != null); return q.length ? q.reduce((s, v) => s + v.qtd, 0) : null; };
 export const proximoEstado = e => ESTADOS[(ESTADOS.indexOf(e) + 1) % ESTADOS.length];
 
 export function novaPeca(pecas, sorte) {
@@ -40,13 +50,14 @@ export function lerPreco(texto) {
 export const mostrarPreco = c => c == null ? '' : (c / 100).toFixed(2).replace('.', ',');
 
 // o que falta para publicar, em frases que a dona entende
-export function problemas(peca) {
+export function problemas(peca, { nova = false } = {}) {
   const f = [];
   if (!peca.fotos.length) f.push('Coloque pelo menos uma foto.');
   if (!peca.nome.trim()) f.push('Escreva o nome da peça.');
   if (!(peca.preco > 0)) f.push('Escreva o preço.');
   if (!peca.categoria) f.push('Escolha o tipo da peça.');
   if (peca.de != null && peca.de <= peca.preco) f.push('O preço "de" precisa ser maior que o preço de agora.');
+  if (nova && peca.variacoes.some(v => v.qtd == null)) f.push('Escreva quantas tem de cada cor e tamanho (0 se acabou).');
   return f;
 }
 
@@ -70,7 +81,7 @@ export function duplicar(peca, pecas, sorte) {
 
 // atalhos da lista
 export const esgotada = peca => peca.variacoes.every(v => v.estado === 'esgotou');
-export const marcarEsgotou = (peca, sim) => ({ ...peca, variacoes: peca.variacoes.map(v => ({ ...v, estado: sim ? 'esgotou' : 'tem' })) });
+export const marcarEsgotou = (peca, sim) => ({ ...peca, variacoes: peca.variacoes.map(v => ({ ...v, qtd: sim ? 0 : null, estado: sim ? 'esgotou' : 'tem' })) });
 export function promocao(peca, novo) {
   if (novo == null) return peca.de == null ? peca : { ...peca, preco: peca.de, de: null };
   const de = peca.de ?? peca.preco;
