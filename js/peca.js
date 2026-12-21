@@ -85,5 +85,5 @@ function ligar(peca, { pecas, tons }, { lojas }, sacola) {
   const ini = imgs.findIndex(i => +i.dataset.i === (e.cor ? fotoDaCor(peca, e.cor) : null)); if (ini > 0) { gal.scrollTo({ left: ini * passo(), behavior: 'instant' }); marca(); }
 
   const outras = filtrar(pecas, { categoria: peca.categoria }).filter(p => p !== peca && temPeca(p)).slice(0, 4);
-  if (outras.length) el.insertAdjacentHTML('afterend', `<section class="outras"><div class="o-cab"><h2>Mais em ${esc(peca.categoria)}</h2><a class="link" href="/senhorita-preview/produtos/?categoria=${encodeURIComponent(peca.categoria)}">Ver tudo</a></div><div class="grade">${outras.map(p => cartao(p, tons)).join('')}</div></section>`);
+  if (outras.length) el.insertAdjacentHTML('afterend', `<section class="outras"><h2>Mais em ${esc(peca.categoria)}</h2><div class="grade">${outras.map(p => cartao(p, tons)).join('')}</div><a class="bt" href="/senhorita-preview/produtos/?categoria=${encodeURIComponent(peca.categoria)}">Ver tudo</a></section>`);
 }

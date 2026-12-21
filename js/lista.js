@@ -58,7 +58,7 @@ function iniciar({ pecas, tons }, novidades) {
     if (foco) $(`[name="${foco[1]}"][value="${CSS.escape(foco[2])}"]`, foco[0])?.focus({ preventScroll: true });
     $('#df .bt').textContent = l.length ? `Ver ${plural(l.length)}` : 'Nada com esses filtros';
     if (document.activeElement !== b1) { b1.value = f.texto; casca.sincronizarBusca(); }
-    $$('#topo nav a, .pe5 a').forEach(a => { const h = a.getAttribute('href'); if (!h.startsWith('/senhorita-preview/produtos/')) return; h.includes('promocao') === f.promocao ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
+    $$('#topo nav a, .pe5 a').forEach(a => { const h = a.getAttribute('href'); if (!h.startsWith('/senhorita-preview/produtos/')) return; h.includes('promocao') === f.promocao && (a.closest('.pe5') || (a.dataset.cat ?? '') === f.categoria) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
   }
   function muda(novo, trocaEndereco = false) {
     f = { ...f, ...novo };
@@ -68,11 +68,14 @@ function iniciar({ pecas, tons }, novidades) {
     if (scrollY > topo + 200) scrollTo({ top: topo, behavior: 'instant' });
   }
 
+  // no computador os tipos de peça ficam no topo, e trocam a lista sem recarregar a página
+  $('#topo nav').addEventListener('click', e => { const a = e.target.closest('[data-cat]'); if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); muda({ ...VAZIO, categoria: a.dataset.cat }); });
+  const aoComeco = () => ($$('.marcados button,.cats button,.f-op input:checked').find(b => b.checkVisibility()))?.focus({ preventScroll: true });
   $('main').addEventListener('click', e => {
     const b = e.target.closest('button,a'); if (!b) return;
     if (b.dataset.cat != null) muda({ categoria: b.dataset.cat });
-    else if (b.dataset.tira) { muda({ [b.dataset.tira]: VAZIO[b.dataset.tira] }); ($('.marcados button') ?? $('.cats button')).focus({ preventScroll: true }); }
-    else if (b.matches('.limpar,.nada .bt')) { muda(VAZIO); $('.cats button').focus({ preventScroll: true }); }
+    else if (b.dataset.tira) { muda({ [b.dataset.tira]: VAZIO[b.dataset.tira] }); aoComeco(); }
+    else if (b.matches('.limpar,.nada .bt')) { muda(VAZIO); aoComeco(); }
     else if (b.matches('.abre-filtro')) { folhaMexeu = false; df.showModal(); }
     else if (b.matches('.card')) guardaAltura();
   });

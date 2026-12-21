@@ -1,42 +1,13 @@
 {
- "destaques": [
-  {
-   "slug": "blusa-cetim-4yrt8",
-   "foto": 1,
-   "palavra": "Cetim"
-  },
-  {
-   "slug": "macaquinho-chiffon-18p8r",
-   "foto": 1,
-   "palavra": "Chiffon"
-  },
-  {
-   "slug": "bata-jade-551qi",
-   "foto": 0,
-   "palavra": "Jade"
-  },
-  {
-   "slug": "macacao-jeans-cargo-10sfr",
-   "foto": 1,
-   "palavra": "Cargo"
-  },
-  {
-   "slug": "conjunto-mika-1740l",
-   "foto": 1,
-   "palavra": "Mika"
-  },
-  {
-   "slug": "body-poa-14gqy",
-   "foto": 2,
-   "palavra": "Poá"
-  }
- ],
  "novidades": [
   "blazer-alfaiataria-premium-12efc",
   "saia-de-cetim-florenca-1nfaw",
   "body-poa-14gqy",
   "macacao-jeans-cargo-10sfr",
-  "camisa-hana-1a1pc"
+  "camisa-hana-1a1pc",
+  "conjunto-mika-1740l",
+  "macaquinho-chiffon-18p8r",
+  "vestido-em-trico-modal-px7hy"
  ],
  "lojas": [
   {
@@ -101,34 +72,10 @@
   }
  ],
  "ofertas": [
-  {
-   "slug": "vestido-rafaella-2s0n2",
-   "fotos": [
-    2,
-    1
-   ]
-  },
-  {
-   "slug": "conjunto-modal-lorena-1l29y",
-   "fotos": [
-    3,
-    5
-   ]
-  },
-  {
-   "slug": "colete-cris-cic9q",
-   "fotos": [
-    1,
-    2
-   ]
-  },
-  {
-   "slug": "conjunto-athena-1uhwl",
-   "fotos": [
-    2,
-    1
-   ]
-  }
+  "vestido-rafaella-2s0n2",
+  "conjunto-modal-lorena-1l29y",
+  "colete-cris-cic9q",
+  "conjunto-athena-1uhwl"
  ],
  "fotoPedido": {
   "slug": "camisa-hana-1a1pc",
