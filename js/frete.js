@@ -13,12 +13,21 @@ export function freteDe(tabela, lugar) {
 }
 export const menorFrete = tabela => tabela?.motoboy.length ? Math.min(...tabela.motoboy.map(l => l.valor)) : null;
 
-// só o CEP sai do site. Devolve o lugar, 'nao-existe', ou null quando a busca não respondeu
-export async function buscarCep(cep, busca = fetch) {
-  try {
-    const r = await busca(`https://viacep.com.br/ws/${cep.replace(/\D/g, '')}/json/`, { signal: AbortSignal.timeout?.(5000), referrerPolicy: 'no-referrer' });
-    if (!r.ok) return null;
-    const d = await r.json();
-    return d.erro ? 'nao-existe' : d.localidade ? { bairro: d.bairro ?? '', cidade: d.localidade, uf: d.uf } : null;
-  } catch { return null; }
+// Só o CEP sai do site. O segundo serviço entra se o primeiro falhar ou demorar, e vale a primeira resposta.
+// Devolve o lugar, 'nao-existe', ou null quando nenhum dos dois respondeu.
+const SERVICOS = ['https://viacep.com.br/ws/{}/json/', 'https://opencep.com/v1/{}'];
+async function pergunta(url, busca) {
+  const r = await busca(url, { signal: AbortSignal.timeout?.(7000), referrerPolicy: 'no-referrer' });
+  if (r.status === 404) return 'nao-existe';
+  if (!r.ok) throw Error(`CEP: ${r.status}`);
+  const d = await r.json();
+  if (d.erro) return 'nao-existe';
+  if (!d.localidade) throw Error('CEP: resposta sem cidade');
+  return { bairro: d.bairro ?? '', cidade: d.localidade, uf: d.uf };
+}
+export async function buscarCep(cep, busca = (...a) => fetch(...a), espera = 1500) {
+  const [um, dois] = SERVICOS.map(s => s.replace('{}', cep.replace(/\D/g, '')));
+  const primeiro = pergunta(um, busca);
+  const cedo = await Promise.race([primeiro.catch(() => null), new Promise(r => setTimeout(r, espera, null))]);
+  return cedo ?? Promise.any([primeiro, pergunta(dois, busca)]).catch(() => null);
 }

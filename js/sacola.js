@@ -57,7 +57,7 @@ export function iniciarSacola({ catalogo, ajustes }) {
   const recado = () => `A loja confirma se a peça está disponível${doCep()?.valor != null || f.entrega === 'retirar' ? '' : ', o frete'} e o pagamento na conversa.`;
   function pinta() {
     if (!$('.fim6', ds)) return;
-    const s = $('.frete', ds); if (s) s.textContent = textoFrete();
+    const s = $('.frete', ds); if (s) { s.textContent = textoFrete(); $('.de-novo', ds).hidden = doCep()?.estado !== 'falhou'; }
     $('.contas', ds).innerHTML = contas(); $('.fim6 .bt', ds).href = link();
     const r = $('.fim6 small', ds); if (r) r.textContent = recado();
   }
@@ -75,7 +75,7 @@ export function iniciarSacola({ catalogo, ajustes }) {
     ds.innerHTML = `<button type="button" class="x">Fechar</button><div class="sac"><h2>Sua sacola</h2>${itens.length ? `<div class="corpo">${lista}<ul>${itens.map(linha).join('')}</ul>
 <fieldset class="esc"><legend>Qual loja vai te atender?</legend>${ajustes.lojas.map((l, n) => radio('lj', n, n === f.loja, l.nome, l.endereco)).join('')}</fieldset>
 <fieldset class="esc"><legend>Como quer receber?</legend>${radio('md', 'retirar', f.entrega === 'retirar', 'Vou retirar na loja')}${radio('md', 'receber', f.entrega === 'receber', 'Receber em casa', menorFrete(ajustes.frete) === null ? 'O frete é combinado na conversa' : `Motoboy a partir de ${real(menorFrete(ajustes.frete))}`)}</fieldset>
-${f.entrega === 'receber' ? `<div class="campo"><label for="cep">CEP de entrega</label><input id="cep" inputmode="numeric" autocomplete="postal-code" maxlength="10" placeholder="00000-000" value="${esc(f.cep)}"${erroCep ? ' aria-invalid="true" aria-describedby="cep-erro"' : ''}>${erroCep ? '<p class="erro" id="cep-erro">Escreva o CEP com 8 números.</p>' : ''}<p class="frete" role="status">${esc(textoFrete())}</p></div>` : ''}
+${f.entrega === 'receber' ? `<div class="campo"><label for="cep">CEP de entrega</label><input id="cep" inputmode="numeric" autocomplete="postal-code" maxlength="10" placeholder="00000-000" value="${esc(f.cep)}"${erroCep ? ' aria-invalid="true" aria-describedby="cep-erro"' : ''}>${erroCep ? '<p class="erro" id="cep-erro">Escreva o CEP com 8 números.</p>' : ''}<p class="frete" role="status">${esc(textoFrete())}</p><button type="button" class="link de-novo"${doCep()?.estado === 'falhou' ? '' : ' hidden'}>Tentar de novo</button></div>` : ''}
 <div class="campo"><label for="nome">Seu nome</label><input id="nome" autocomplete="name" maxlength="80" value="${esc(f.nome)}"></div></div>
 <div class="fim6"><div class="contas">${contas()}</div><a class="bt" target="_blank" rel="noopener" href="${esc(link())}">Mandar no WhatsApp</a>${enviado ? '<button type="button" class="link esvazia">Já mandei, esvaziar a sacola</button>' : `<small>${recado()}</small>`}</div>`
       : `<div class="corpo vazia">${lista}<p>Ainda não tem nada aqui.</p><a class="bt" href="/senhorita-preview/produtos/">Ver as peças</a></div>`}</div>`;
@@ -101,6 +101,7 @@ ${f.entrega === 'receber' ? `<div class="campo"><label for="cep">CEP de entrega<
     }
     else if (d.mais) mexe(+d.mais, itens[d.mais].qtd + 1, `[data-mais="${d.mais}"]`);
     else if (d.tira) sobe(+d.tira, () => mexe(+d.tira, 0, '.x'));
+    else if (t.matches('.de-novo')) { $('#cep', ds).focus(); procura(); pinta(); }
     else if (t.matches('.esvazia')) { enviado = false; salva([]); desenha('.x'); }
     else if (t.closest('.fim6')) envia(e);
   });
