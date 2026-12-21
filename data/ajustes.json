@@ -1,0 +1,137 @@
+{
+ "destaques": [
+  {
+   "slug": "blusa-cetim-4yrt8",
+   "foto": 1,
+   "palavra": "Cetim"
+  },
+  {
+   "slug": "macaquinho-chiffon-18p8r",
+   "foto": 1,
+   "palavra": "Chiffon"
+  },
+  {
+   "slug": "bata-jade-551qi",
+   "foto": 0,
+   "palavra": "Jade"
+  },
+  {
+   "slug": "macacao-jeans-cargo-10sfr",
+   "foto": 1,
+   "palavra": "Cargo"
+  },
+  {
+   "slug": "conjunto-mika-1740l",
+   "foto": 1,
+   "palavra": "Mika"
+  },
+  {
+   "slug": "body-poa-14gqy",
+   "foto": 2,
+   "palavra": "Poá"
+  }
+ ],
+ "novidades": [
+  "blazer-alfaiataria-premium-12efc",
+  "saia-de-cetim-florenca-1nfaw",
+  "body-poa-14gqy",
+  "macacao-jeans-cargo-10sfr",
+  "camisa-hana-1a1pc"
+ ],
+ "lojas": [
+  {
+   "nome": "Loja 1",
+   "endereco": "Av. Cora Coralina, 1180",
+   "whatsapp": "5519992583485",
+   "foto": {
+    "slug": "saia-plissada-feminina-j9oue",
+    "foto": 2
+   }
+  },
+  {
+   "nome": "Loja 2",
+   "endereco": "Rua Carlos Drummond de Andrade, 635",
+   "whatsapp": "5519981949070",
+   "foto": {
+    "slug": "conjunto-mika-1740l",
+    "foto": 3
+   }
+  }
+ ],
+ "instagram": "https://www.instagram.com/senhoritamodaeacessorioss",
+ "facebook": "https://www.facebook.com/senhoritamacessorioss",
+ "email": "senhoritalojaonline15@gmail.com",
+ "cnpj": "35.171.888/0001-00",
+ "trocas": "",
+ "tipos": [
+  {
+   "categoria": "Vestidos",
+   "slug": "vestido-em-trico-modal-px7hy",
+   "foto": 3
+  },
+  {
+   "categoria": "Conjuntos",
+   "slug": "conjunto-mika-1740l",
+   "foto": 1
+  },
+  {
+   "categoria": "Blusas",
+   "slug": "blusa-cetim-4yrt8",
+   "foto": 1
+  },
+  {
+   "categoria": "Calças",
+   "slug": "calca-black-shine-qoos9",
+   "foto": 1
+  },
+  {
+   "categoria": "Saias e shorts",
+   "slug": "saia-de-cetim-florenca-1nfaw",
+   "foto": 5
+  },
+  {
+   "categoria": "Macacões",
+   "slug": "macaquinho-chiffon-18p8r",
+   "foto": 1
+  },
+  {
+   "categoria": "Acessórios",
+   "slug": "cinto-country-1sl2n",
+   "foto": 0
+  }
+ ],
+ "ofertas": [
+  {
+   "slug": "vestido-rafaella-2s0n2",
+   "fotos": [
+    2,
+    1
+   ]
+  },
+  {
+   "slug": "conjunto-modal-lorena-1l29y",
+   "fotos": [
+    3,
+    5
+   ]
+  },
+  {
+   "slug": "colete-cris-cic9q",
+   "fotos": [
+    1,
+    2
+   ]
+  },
+  {
+   "slug": "conjunto-athena-1uhwl",
+   "fotos": [
+    2,
+    1
+   ]
+  }
+ ],
+ "fotoPedido": {
+  "slug": "camisa-hana-1a1pc",
+  "foto": 3
+ }
+}

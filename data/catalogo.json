@@ -1,0 +1,2735 @@
+{
+ "geradoEm": "2026-12-21",
+ "tons": {
+  "Amarelo": "#F0D662",
+  "Amarelo manteiga": "#F4E3A1",
+  "Azul": "#2F5FA8",
+  "Azul bebê": "#93BDE8",
+  "Branca c/ rosa": "#F6EDEE",
+  "Branco": "#FFFFFF",
+  "Cappuccino": "#B9A596",
+  "Caramelo": "#B5713A",
+  "Champanhe": "#E8D5A8",
+  "Cinza": "#8E9097",
+  "Cru": "#EBE2D0",
+  "Marrom": "#6B4030",
+  "Nude": "#D9B79C",
+  "Off white": "#F5F1E8",
+  "Preto": "#1D1B1E",
+  "Rosa": "#EE9DBB",
+  "Terracota": "#B4553A",
+  "Verde": "#4E8A5B",
+  "Verde Menta": "#A9DCC3",
+  "Verde Oliva": "#6B7040",
+  "Vermelho": "#D61F26",
+  "Vinho": "#6B1630"
+ },
+ "pecas": [
+  {
+   "slug": "bata-jade-551qi",
+   "nome": "Bata Jade",
+   "categoria": "Blusas",
+   "preco": 5999,
+   "de": null,
+   "descricao": "Bata Jade\nTAM U / veste do 36 ao 40\nTecido marrant de alta qualidade",
+   "veste": "36 ao 40",
+   "fotos": [
+    {
+     "arq": "bata-jade-551qi_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "bata-jade-551qi_1.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [
+    {
+     "nome": "Vermelho",
+     "foto": 0
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Vermelho",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 0
+  },
+  {
+   "slug": "bata-raissa-1c7rg",
+   "nome": "Bata Raissa",
+   "categoria": "Blusas",
+   "preco": 6999,
+   "de": null,
+   "descricao": "Bata Raissa\nTAM U / Veste do 36 ao 42\nTecido em tule\nAcompanha bata e top faixa",
+   "veste": "36 ao 42",
+   "fotos": [
+    {
+     "arq": "bata-raissa-1c7rg_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "bata-raissa-1c7rg_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "bata-raissa-1c7rg_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "bata-raissa-1c7rg_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "bata-raissa-1c7rg_4.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "bata-raissa-1c7rg_5.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 5,
+   "cores": [
+    {
+     "nome": "Branco",
+     "foto": 5
+    },
+    {
+     "nome": "Verde",
+     "foto": null
+    },
+    {
+     "nome": "Azul bebê",
+     "foto": null
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Branco",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Verde",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 1
+  },
+  {
+   "slug": "blazer-alfaiataria-premium-12efc",
+   "nome": "Blazer alfaiataria",
+   "categoria": "Blusas",
+   "preco": 10999,
+   "de": null,
+   "descricao": "Blazer Alfaiataria Premium\nTAM U\nServe do 36 ao 42\nAlfaiataria de alta qualidade",
+   "veste": "36 ao 42",
+   "fotos": [
+    {
+     "arq": "blazer-alfaiataria-premium-12efc_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blazer-alfaiataria-premium-12efc_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blazer-alfaiataria-premium-12efc_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blazer-alfaiataria-premium-12efc_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blazer-alfaiataria-premium-12efc_4.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blazer-alfaiataria-premium-12efc_5.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 3,
+   "cores": [
+    {
+     "nome": "Marrom",
+     "foto": 3
+    },
+    {
+     "nome": "Preto",
+     "foto": 4
+    },
+    {
+     "nome": "Nude",
+     "foto": null
+    },
+    {
+     "nome": "Terracota",
+     "foto": null
+    },
+    {
+     "nome": "Branco",
+     "foto": 0
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Nude",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Terracota",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Branco",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    }
+   ],
+   "ordem": 2
+  },
+  {
+   "slug": "blusa-cetim-4yrt8",
+   "nome": "Blusa cetim",
+   "categoria": "Blusas",
+   "preco": 6999,
+   "de": null,
+   "descricao": "Características principais: - Blusa cetim frente única com design sofisticado - Tecido com toque aveludado e brilho sutil - Modelagem que valoriza o corpo com caimento perfeito - Ideal para eventos, jantares ou momentos de lazer com estilo - Fácil combinação com saias, calças ou shorts para looks versáteis\nAposte na Blusa Cetim Frente Única para transformar seu visual com uma peça que traduz elegância e delicadeza, perfeita para mulheres que buscam sofisticação em cada detalhe.\nComposição: 100% poliéster cetim Tamanhos disponíveis: P, M, G",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "blusa-cetim-4yrt8_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blusa-cetim-4yrt8_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blusa-cetim-4yrt8_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blusa-cetim-4yrt8_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blusa-cetim-4yrt8_4.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [
+    {
+     "nome": "Champanhe",
+     "foto": null
+    },
+    {
+     "nome": "Preto",
+     "foto": null
+    },
+    {
+     "nome": "Vinho",
+     "foto": 4
+    },
+    {
+     "nome": "Marrom",
+     "foto": 3
+    },
+    {
+     "nome": "Azul bebê",
+     "foto": 1
+    }
+   ],
+   "tamanhos": [
+    "P",
+    "M",
+    "G"
+   ],
+   "variacoes": [
+    {
+     "cor": "Champanhe",
+     "tam": "M",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Champanhe",
+     "tam": "G",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Champanhe",
+     "tam": "P",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": "M",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": "G",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": "P",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "M",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "G",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "P",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "M",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "G",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "P",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": "M",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": "G",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": "P",
+     "estado": "tem",
+     "preco": null
+    }
+   ],
+   "ordem": 3
+  },
+  {
+   "slug": "blusa-confy-d0wto",
+   "nome": "Blusa Confy",
+   "categoria": "Blusas",
+   "preco": 7999,
+   "de": null,
+   "descricao": "Blusa Confy\nTAM U // Veste do 36 ao 42\nTecido em poliamida de alta qualidade",
+   "veste": "36 ao 42",
+   "fotos": [
+    {
+     "arq": "blusa-confy-d0wto_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blusa-confy-d0wto_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blusa-confy-d0wto_2.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [
+    {
+     "nome": "Azul bebê",
+     "foto": null
+    },
+    {
+     "nome": "Marrom",
+     "foto": null
+    },
+    {
+     "nome": "Off white",
+     "foto": null
+    },
+    {
+     "nome": "Preto",
+     "foto": null
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Azul bebê",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Off white",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 4
+  },
+  {
+   "slug": "blusa-liz-1hasu",
+   "nome": "Blusa Liz",
+   "categoria": "Blusas",
+   "preco": 8999,
+   "de": null,
+   "descricao": "Blusa Liz\nTAM U / Veste do 36 ao 44\nTecido em poliamida de alta qualidade\nDuplo forro\nveate até 46",
+   "veste": "36 ao 44",
+   "fotos": [
+    {
+     "arq": "blusa-liz-1hasu_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blusa-liz-1hasu_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "blusa-liz-1hasu_2.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 2,
+   "cores": [
+    {
+     "nome": "Marrom",
+     "foto": 0
+    },
+    {
+     "nome": "Amarelo manteiga",
+     "foto": 2
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Amarelo manteiga",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 5
+  },
+  {
+   "slug": "blusa-trico-peplum-p2l8s",
+   "nome": "Blusa tricô peplum",
+   "categoria": "Blusas",
+   "preco": 9000,
+   "de": 12999,
+   "descricao": "Blusa Tricô Peplum\nTAM U / Veste do 36 ao 44\nTecido em tricô modal de alta qualidade",
+   "veste": "36 ao 44",
+   "fotos": [
+    {
+     "arq": "blusa-trico-peplum-p2l8s_0.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [
+    {
+     "nome": "Vinho",
+     "foto": null
+    },
+    {
+     "nome": "Marrom",
+     "foto": 0
+    },
+    {
+     "nome": "Off white",
+     "foto": null
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Vinho",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Off white",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 6
+  },
+  {
+   "slug": "body-poa-14gqy",
+   "nome": "Body Poá",
+   "categoria": "Blusas",
+   "preco": 5999,
+   "de": null,
+   "descricao": "Body Poa\nTAM U / Veste do 36 ao 42\nTecido de tule",
+   "veste": "36 ao 42",
+   "fotos": [
+    {
+     "arq": "body-poa-14gqy_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "body-poa-14gqy_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "body-poa-14gqy_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "body-poa-14gqy_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "body-poa-14gqy_4.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 3,
+   "cores": [
+    {
+     "nome": "Branco",
+     "foto": 4
+    },
+    {
+     "nome": "Preto",
+     "foto": 2
+    },
+    {
+     "nome": "Marrom",
+     "foto": 3
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Branco",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 7
+  },
+  {
+   "slug": "calca-black-shine-qoos9",
+   "nome": "Calça Black Shine",
+   "categoria": "Calças",
+   "preco": 17999,
+   "de": null,
+   "descricao": "Calça Black Shine\nTAM 36 ao 44\nJeans de alta qualidade",
+   "veste": "36 ao 44",
+   "fotos": [
+    {
+     "arq": "calca-black-shine-qoos9_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "calca-black-shine-qoos9_1.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [],
+   "tamanhos": [
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+   ],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": "36",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "38",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "40",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "42",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "44",
+     "estado": "tem",
+     "preco": null
+    }
+   ],
+   "ordem": 8
+  },
+  {
+   "slug": "calca-flare-poliamida-3lxu5",
+   "nome": "Calça reta com cordão",
+   "categoria": "Calças",
+   "preco": 10999,
+   "de": null,
+   "descricao": "A Calça Flare Poliamida é a combinação perfeita de conforto e estilo para o seu dia a dia. Confeccionada com tecido de alta qualidade, oferece um caimento impecável e liberdade de movimento. O cordão ajustável na cintura garante um ajuste personalizado, valorizando a silhueta com praticidade.\nDisponível nos tamanhos do 36 ao 44, essa calça é ideal para quem busca versatilidade e modernidade em qualquer ocasião!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "calca-flare-poliamida-3lxu5_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "calca-flare-poliamida-3lxu5_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "calca-flare-poliamida-3lxu5_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "calca-flare-poliamida-3lxu5_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "calca-flare-poliamida-3lxu5_4.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "calca-flare-poliamida-3lxu5_5.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [
+    {
+     "nome": "Rosa",
+     "foto": null
+    },
+    {
+     "nome": "Preto",
+     "foto": 3
+    },
+    {
+     "nome": "Cinza",
+     "foto": 1
+    },
+    {
+     "nome": "Branca c/ rosa",
+     "foto": 0
+    },
+    {
+     "nome": "Marrom",
+     "foto": null
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Rosa",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Cinza",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Branca c/ rosa",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    }
+   ],
+   "ordem": 9
+  },
+  {
+   "slug": "calca-jeans-marrom-escuro-y8t72",
+   "nome": "Calça wide marrom",
+   "categoria": "Calças",
+   "preco": 14999,
+   "de": null,
+   "descricao": "Calça feminina de tecido com corte reto: elegância e conforto para o seu dia a dia. Confeccionada em tecido de alta qualidade, oferece caimento perfeito e toque macio. O corte reto valoriza todos os tipos de corpo, proporcionando um visual moderno e sofisticado. Ideal para o trabalho, eventos casuais ou para compor looks versáteis. Invista em uma peça chave para o seu guarda-roupa!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "calca-jeans-marrom-escuro-y8t72_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "calca-jeans-marrom-escuro-y8t72_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "calca-jeans-marrom-escuro-y8t72_2.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 2,
+   "cores": [],
+   "tamanhos": [
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+   ],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": "36",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "38",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "40",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "42",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "44",
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 10
+  },
+  {
+   "slug": "calca-wide-com-aplicacoes-bbds4",
+   "nome": "Calça com rebites",
+   "categoria": "Calças",
+   "preco": 16999,
+   "de": null,
+   "descricao": "A Calça Wide com Aplicações é perfeita para quem busca um visual moderno e cheio de atitude. Confeccionada em jeans resistente e de alta qualidade, oferece conforto e durabilidade para o dia a dia. Os rebites adicionam um toque descolado e estiloso, ideal para compor looks casuais e urbanos. Uma peça versátil que não pode faltar no seu guarda-roupa!\nTAM do 36 ao 44",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "calca-wide-com-aplicacoes-bbds4_0.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [],
+   "tamanhos": [
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+   ],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": "36",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "38",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "40",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "42",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "44",
+     "estado": "tem",
+     "preco": null
+    }
+   ],
+   "ordem": 11
+  },
+  {
+   "slug": "camisa-hana-1a1pc",
+   "nome": "Camisa Hana",
+   "categoria": "Blusas",
+   "preco": 8999,
+   "de": null,
+   "descricao": "Camisa Hana\nTAM U / veste do 36 ao 44\nTecido em linho de alta qualidade",
+   "veste": "36 ao 44",
+   "fotos": [
+    {
+     "arq": "camisa-hana-1a1pc_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "camisa-hana-1a1pc_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "camisa-hana-1a1pc_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "camisa-hana-1a1pc_3.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 2,
+   "cores": [
+    {
+     "nome": "Branco",
+     "foto": null
+    },
+    {
+     "nome": "Amarelo",
+     "foto": null
+    },
+    {
+     "nome": "Azul bebê",
+     "foto": 2
+    },
+    {
+     "nome": "Rosa",
+     "foto": 1
+    },
+    {
+     "nome": "Marrom",
+     "foto": 0
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Branco",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Amarelo",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Rosa",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 12
+  },
+  {
+   "slug": "cinto-basic-nh1fw",
+   "nome": "Cinto Basic",
+   "categoria": "Acessórios",
+   "preco": 3999,
+   "de": null,
+   "descricao": "O Cinto Basic é o acessório perfeito para quem valoriza estilo e qualidade. Feito com material resistente, garante durabilidade e acabamento sofisticado. Sua fivela oval metálica adiciona um toque moderno e elegante, ideal para complementar tanto looks casuais quanto produções especiais. Invista em um cinto que une personalidade e charme para transformar seu visual com praticidade e estilo!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "cinto-basic-nh1fw_0.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 13
+  },
+  {
+   "slug": "cinto-com-fivela-oval-1tlh9",
+   "nome": "Cinto de ilhós",
+   "categoria": "Acessórios",
+   "preco": 7999,
+   "de": null,
+   "descricao": "O Cinto com Fivela Oval é o acessório ideal para quem busca unir estilo e autenticidade em um único detalhe. Confeccionado com material resistente e acabamento de alta qualidade, oferece durabilidade e sofisticação ao seu visual.\nSua fivela oval elegante, combinada com ilhóses modernos, valoriza qualquer look, seja para o dia a dia ou ocasiões especiais. Aposte nesse cinto para dar um toque de personalidade e charme às suas produções!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "cinto-com-fivela-oval-1tlh9_0.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 14
+  },
+  {
+   "slug": "cinto-com-fivela-oval-metalica-14snd",
+   "nome": "Cinto fivela oval",
+   "categoria": "Acessórios",
+   "preco": 3999,
+   "de": null,
+   "descricao": "O Cinto com fivela oval metálica é o acessório perfeito para quem busca estilo e durabilidade. Confeccionado com material resistente, oferece acabamento sofisticado e alta qualidade.\nSua fivela oval metálica traz um toque moderno e elegante, ideal para valorizar looks do dia a dia ou ocasiões especiais. Invista em um cinto que combina personalidade e charme para transformar seu visual!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "cinto-com-fivela-oval-metalica-1_0.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 15
+  },
+  {
+   "slug": "cinto-com-fivela-retangular-3jlgc",
+   "nome": "Cinto fivela retangular",
+   "categoria": "Acessórios",
+   "preco": 7999,
+   "de": null,
+   "descricao": "O Cinto com Fivela Retangular é o acessório perfeito para quem deseja unir estilo e funcionalidade em uma peça só. Confeccionado com material resistente e acabamento impecável, ele garante durabilidade e um toque de sofisticação ao seu visual.\nSua fivela retangular, moderna e elegante, valoriza qualquer look, seja para o dia a dia ou eventos especiais. Aposte nesse cinto para complementar suas produções com personalidade e charme!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "cinto-com-fivela-retangular-3jlg_0.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 16
+  },
+  {
+   "slug": "cinto-country-1sl2n",
+   "nome": "Cinto Country",
+   "categoria": "Acessórios",
+   "preco": 7999,
+   "de": null,
+   "descricao": "O Cinto Country é a escolha ideal para quem busca um acessório com atitude e estilo marcante. Confeccionado com material resistente, oferece durabilidade e um acabamento moderno que destaca qualquer look.\nAs tachas metálicas conferem um toque ousado e contemporâneo, perfeito para compor visuais do dia a dia ou para ocasiões especiais. Invista em um cinto que combina personalidade e charme para transformar sua produção!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "cinto-country-1sl2n_0.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 17
+  },
+  {
+   "slug": "cinto-rodeio-1i16b",
+   "nome": "Cinto Rodeio",
+   "categoria": "Acessórios",
+   "preco": 7999,
+   "de": null,
+   "descricao": "O Cinto Rodeio é o acessório ideal para quem busca combinar estilo e resistência. Feito com material durável, oferece acabamento refinado e alta qualidade.\nSeus detalhes metálicos e a fivela moderna proporcionam um toque de sofisticação, perfeito para valorizar tanto looks casuais quanto produções mais elaboradas. Invista em um cinto que transforma seu visual com personalidade e charme!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "cinto-rodeio-1i16b_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "cinto-rodeio-1i16b_1.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 18
+  },
+  {
+   "slug": "colete-cris-cic9q",
+   "nome": "Colete Cris",
+   "categoria": "Blusas",
+   "preco": 5999,
+   "de": 7999,
+   "descricao": "Colete Cris\nTecido tricô modal de alta qualidade\nTAM U | Veste do 36 ao 44",
+   "veste": "36 ao 44",
+   "fotos": [
+    {
+     "arq": "colete-cris-cic9q_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "colete-cris-cic9q_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "colete-cris-cic9q_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "colete-cris-cic9q_3.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [
+    {
+     "nome": "Nude",
+     "foto": 3
+    },
+    {
+     "nome": "Preto",
+     "foto": 1
+    },
+    {
+     "nome": "Azul",
+     "foto": null
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Nude",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Azul",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": 7999
+    }
+   ],
+   "ordem": 19
+  },
+  {
+   "slug": "conjunto-athena-1uhwl",
+   "nome": "Conjunto Athena",
+   "categoria": "Conjuntos",
+   "preco": 9999,
+   "de": 11999,
+   "descricao": "Conjunto Athena\nTAM U | Serve do 36 ao 42\nTecido duna premium",
+   "veste": "36 ao 42",
+   "fotos": [
+    {
+     "arq": "conjunto-athena-1uhwl_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-athena-1uhwl_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-athena-1uhwl_2.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 2,
+   "cores": [
+    {
+     "nome": "Marrom",
+     "foto": 2
+    },
+    {
+     "nome": "Preto",
+     "foto": null
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 20
+  },
+  {
+   "slug": "conjunto-caribe-4t2u6",
+   "nome": "Conjunto Capri",
+   "categoria": "Conjuntos",
+   "preco": 12999,
+   "de": null,
+   "descricao": "Conjunto Capri\nTAM U / Veste do 36 ao 42\nTecido Viscolinho de alta qualidade\nAcompanha: Kimono e short",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "conjunto-caribe-4t2u6_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-caribe-4t2u6_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-caribe-4t2u6_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-caribe-4t2u6_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-caribe-4t2u6_4.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-caribe-4t2u6_5.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 5,
+   "cores": [
+    {
+     "nome": "Verde",
+     "foto": null
+    },
+    {
+     "nome": "Azul",
+     "foto": 5
+    },
+    {
+     "nome": "Rosa",
+     "foto": null
+    },
+    {
+     "nome": "Marrom",
+     "foto": 0
+    },
+    {
+     "nome": "Caramelo",
+     "foto": null
+    },
+    {
+     "nome": "Nude",
+     "foto": null
+    },
+    {
+     "nome": "Preto",
+     "foto": null
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Verde",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Azul",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Rosa",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Caramelo",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Nude",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 21
+  },
+  {
+   "slug": "conjunto-fitness-1g56k",
+   "nome": "Conjunto canelado",
+   "categoria": "Conjuntos",
+   "preco": 9999,
+   "de": null,
+   "descricao": "O Conjunto Fitness é perfeito para quem deseja unir conforto e estilo em um visual moderno. Confeccionado com tecido de alta qualidade, garante um caimento perfeito e liberdade de movimento. Ideal para diversas ocasiões, do dia a dia a eventos descontraídos.\nDisponível nos tamanhos do 36 ao 44, é a escolha certa para quem quer estar na moda com praticidade e atitude!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "conjunto-fitness-1g56k_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-fitness-1g56k_1.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [
+    {
+     "nome": "Preto",
+     "foto": null
+    },
+    {
+     "nome": "Azul bebê",
+     "foto": null
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 22
+  },
+  {
+   "slug": "conjunto-mika-1740l",
+   "nome": "Conjunto Mika",
+   "categoria": "Conjuntos",
+   "preco": 12999,
+   "de": null,
+   "descricao": "Conjunto Mika\nTAM Único (veste do 36 ao 42)\nTecido de alta qualidade em linho\nPossui bojo e regulagem na alça",
+   "veste": "36 ao 42",
+   "fotos": [
+    {
+     "arq": "conjunto-mika-1740l_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-mika-1740l_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-mika-1740l_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-mika-1740l_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-mika-1740l_4.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [
+    {
+     "nome": "Rosa",
+     "foto": 0
+    },
+    {
+     "nome": "Vinho",
+     "foto": null
+    },
+    {
+     "nome": "Verde Oliva",
+     "foto": 4
+    },
+    {
+     "nome": "Azul bebê",
+     "foto": null
+    },
+    {
+     "nome": "Marrom",
+     "foto": 1
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Rosa",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Verde Oliva",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    }
+   ],
+   "ordem": 23
+  },
+  {
+   "slug": "conjunto-modal-lorena-1l29y",
+   "nome": "Conjunto Lorena",
+   "categoria": "Conjuntos",
+   "preco": 17999,
+   "de": 24900,
+   "descricao": "Conjunto tricô modal Lorena perfeito para o seu dia a dia. Feito com tecido macio e de alta qualidade, ele oferece aconchego sem abrir mão da elegância. Ideal para momentos de lazer, aerolook ou passeios casuais, este conjunto combina praticidade e moda em uma peça versátil.\nGaranta já o seu e sinta a diferença no toque e no caimento!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "conjunto-modal-lorena-1l29y_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-modal-lorena-1l29y_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-modal-lorena-1l29y_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-modal-lorena-1l29y_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-modal-lorena-1l29y_4.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-modal-lorena-1l29y_5.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 3,
+   "cores": [
+    {
+     "nome": "Cappuccino",
+     "foto": 3
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Cappuccino",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 24
+  },
+  {
+   "slug": "conjunto-moletom-1blnx",
+   "nome": "Conjunto Paris",
+   "categoria": "Conjuntos",
+   "preco": 17999,
+   "de": null,
+   "descricao": "Conjunto Moletom\nTAM U // Veste do 36 ao 42\nUm moletom de alta qualidade, PERFEITOOO",
+   "veste": "36 ao 42",
+   "fotos": [
+    {
+     "arq": "conjunto-moletom-1blnx_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-moletom-1blnx_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-moletom-1blnx_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-moletom-1blnx_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "conjunto-moletom-1blnx_4.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [
+    {
+     "nome": "Branco",
+     "foto": 0
+    },
+    {
+     "nome": "Marrom",
+     "foto": 3
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Branco",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 25
+  },
+  {
+   "slug": "macacao-jeans-cargo-10sfr",
+   "nome": "Macacão jeans cargo",
+   "categoria": "Macacões",
+   "preco": 17999,
+   "de": null,
+   "descricao": "Nosso macacao em tecido jeans na cor off, disponível do P ao G, tem uma modelagem impecável.\nA modelo está usando TAM P (36/38)\nTam M (40/42)\nTam G (44)",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "macacao-jeans-cargo-10sfr_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "macacao-jeans-cargo-10sfr_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "macacao-jeans-cargo-10sfr_2.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [],
+   "tamanhos": [
+    "P",
+    "M",
+    "G"
+   ],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": "P",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "M",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "G",
+     "estado": "tem",
+     "preco": null
+    }
+   ],
+   "ordem": 26
+  },
+  {
+   "slug": "macaquinho-chiffon-18p8r",
+   "nome": "Macaquinho chiffon",
+   "categoria": "Macacões",
+   "preco": 13999,
+   "de": null,
+   "descricao": "Macaquinho Chiffon\nTecido chiffon de alta qualidade\nTAM U | serve do 36 ao 44\nUma peça indispensável no seu guarda-roupa",
+   "veste": "36 ao 44",
+   "fotos": [
+    {
+     "arq": "macaquinho-chiffon-18p8r_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "macaquinho-chiffon-18p8r_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "macaquinho-chiffon-18p8r_2.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [
+    {
+     "nome": "Vinho",
+     "foto": 1
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Vinho",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 27
+  },
+  {
+   "slug": "meia-calca-termica-vwix7",
+   "nome": "Meia-calça térmica",
+   "categoria": "Acessórios",
+   "preco": 4000,
+   "de": 5999,
+   "descricao": "Meia Calça Térmica translúcida\nTAM U Serve do 36 ao 44\nTAM Plus serve até 52\nTérmica, tecido de alta qualidade",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "meia-calca-termica-vwix7_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "meia-calca-termica-vwix7_1.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [],
+   "tamanhos": [
+    "Único",
+    "Plus"
+   ],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": "Único",
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "Plus",
+     "estado": "tem",
+     "preco": null
+    }
+   ],
+   "ordem": 28
+  },
+  {
+   "slug": "regata-cloe-135tg",
+   "nome": "Regata Cloe",
+   "categoria": "Blusas",
+   "preco": 6999,
+   "de": null,
+   "descricao": "A Regata Cloe é a escolha ideal para quem valoriza conforto e estilo em uma só peça. Confeccionada em tecido de alta qualidade, ela possui duplo forro que elimina qualquer transparência, garantindo segurança e elegância. O tamanho único veste do 36 ao 42/44, oferecendo um caimento perfeito para diversas silhuetas. Versátil e sofisticada, a Regata Cloe é essencial para compor looks modernos e cheios de personalidade!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "regata-cloe-135tg_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "regata-cloe-135tg_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "regata-cloe-135tg_2.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 1,
+   "cores": [
+    {
+     "nome": "Marrom",
+     "foto": 0
+    },
+    {
+     "nome": "Preto",
+     "foto": 0
+    },
+    {
+     "nome": "Azul bebê",
+     "foto": 1
+    },
+    {
+     "nome": "Rosa",
+     "foto": 1
+    },
+    {
+     "nome": "Amarelo",
+     "foto": 1
+    },
+    {
+     "nome": "Cinza",
+     "foto": null
+    },
+    {
+     "nome": "Vinho",
+     "foto": 2
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Rosa",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Amarelo",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Cinza",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": null,
+     "estado": "tem",
+     "preco": null
+    }
+   ],
+   "ordem": 29
+  },
+  {
+   "slug": "saia-de-cetim-florenca-1nfaw",
+   "nome": "Saia Florença",
+   "categoria": "Saias e shorts",
+   "preco": 8999,
+   "de": null,
+   "descricao": "Saia de cetim florença\nTAM P/ M e G\nP veste: 36/38\nM veste: 40/42\nG veste: 42/44\nTecido em cetim de alta qualidade",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "saia-de-cetim-florenca-1nfaw_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-de-cetim-florenca-1nfaw_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-de-cetim-florenca-1nfaw_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-de-cetim-florenca-1nfaw_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-de-cetim-florenca-1nfaw_4.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-de-cetim-florenca-1nfaw_5.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 5,
+   "cores": [
+    {
+     "nome": "Preto",
+     "foto": 4
+    },
+    {
+     "nome": "Branco",
+     "foto": 5
+    },
+    {
+     "nome": "Champanhe",
+     "foto": 0
+    },
+    {
+     "nome": "Azul bebê",
+     "foto": null
+    }
+   ],
+   "tamanhos": [
+    "M",
+    "G"
+   ],
+   "variacoes": [
+    {
+     "cor": "Preto",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": "G",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Branco",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Branco",
+     "tam": "G",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Champanhe",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Champanhe",
+     "tam": "G",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": "M",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 30
+  },
+  {
+   "slug": "saia-plissada-feminina-j9oue",
+   "nome": "Saia plissada",
+   "categoria": "Saias e shorts",
+   "preco": 6999,
+   "de": null,
+   "descricao": "Shorts saia plissada\nTecido em alfaiataria de alta qualidade\npossui shorts em baixo\nTam P ( veste 36)\nTAM M ( veste 38/40)\nTam G ( veste 42/44)",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "saia-plissada-feminina-j9oue_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-plissada-feminina-j9oue_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-plissada-feminina-j9oue_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-plissada-feminina-j9oue_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-plissada-feminina-j9oue_4.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "saia-plissada-feminina-j9oue_5.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 5,
+   "cores": [
+    {
+     "nome": "Vinho",
+     "foto": 0
+    },
+    {
+     "nome": "Cinza",
+     "foto": null
+    },
+    {
+     "nome": "Marrom",
+     "foto": null
+    },
+    {
+     "nome": "Vermelho",
+     "foto": null
+    }
+   ],
+   "tamanhos": [
+    "P",
+    "M",
+    "G"
+   ],
+   "variacoes": [
+    {
+     "cor": "Vinho",
+     "tam": "P",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "M",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Cinza",
+     "tam": "P",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Cinza",
+     "tam": "M",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Cinza",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "P",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "M",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Vermelho",
+     "tam": "P",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Vermelho",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Vermelho",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 31
+  },
+  {
+   "slug": "shorts-jeans-com-cinto-de-tachas-1smcn",
+   "nome": "Shorts com tachas",
+   "categoria": "Saias e shorts",
+   "preco": 11000,
+   "de": null,
+   "descricao": "Shorts jeans com cinto de tachas: a peça perfeita para quem busca estilo e atitude no visual. Confeccionado em jeans de alta qualidade, oferece conforto e durabilidade. O cinto de tachas adiciona um toque moderno e ousado, ideal para looks casuais e descolados. Versátil e cheio de personalidade, é indispensável no seu guarda-roupa!",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "shorts-jeans-com-cinto-de-tachas_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "shorts-jeans-com-cinto-de-tachas_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "shorts-jeans-com-cinto-de-tachas_2.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [],
+   "tamanhos": [
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+   ],
+   "variacoes": [
+    {
+     "cor": null,
+     "tam": "36",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "38",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "40",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "44",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": null,
+     "tam": "42",
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 32
+  },
+  {
+   "slug": "shorts-saia-helena-linho",
+   "nome": "Shorts-saia Helena",
+   "categoria": "Saias e shorts",
+   "preco": 7999,
+   "de": null,
+   "descricao": "Shorts Saia Helena Linho\nTecido em linho de alta qualidade\nMedidas:\nP (36/38)\nM (40/42)\nG ( 44)\nGG (46)",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "shorts-saia-helena-linho_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "shorts-saia-helena-linho_1.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 0,
+   "cores": [
+    {
+     "nome": "Vinho",
+     "foto": null
+    },
+    {
+     "nome": "Azul",
+     "foto": null
+    },
+    {
+     "nome": "Branco",
+     "foto": null
+    },
+    {
+     "nome": "Cru",
+     "foto": null
+    },
+    {
+     "nome": "Amarelo",
+     "foto": null
+    },
+    {
+     "nome": "Terracota",
+     "foto": null
+    },
+    {
+     "nome": "Marrom",
+     "foto": null
+    }
+   ],
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "variacoes": [
+    {
+     "cor": "Vinho",
+     "tam": "P",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Azul",
+     "tam": "P",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Azul",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Azul",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Azul",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Branco",
+     "tam": "P",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Branco",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Branco",
+     "tam": "G",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Branco",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Cru",
+     "tam": "P",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Cru",
+     "tam": "M",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Cru",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Cru",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Amarelo",
+     "tam": "P",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Amarelo",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Amarelo",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Amarelo",
+     "tam": "GG",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Terracota",
+     "tam": "P",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Terracota",
+     "tam": "M",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Terracota",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Terracota",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "P",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "G",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 33
+  },
+  {
+   "slug": "shorts-saia-melissa-d0oc0",
+   "nome": "Saia Melissa",
+   "categoria": "Saias e shorts",
+   "preco": 6999,
+   "de": null,
+   "descricao": "Tecido em alfaiataria de alta qualidade\nDesign moderno com fenda lateral\nVersátil para o dia a dia ou eventos especiais\nTAM P ( 34/36)\nTAM M (38/40)\nTAM G (42/44)\nTAM GG (46)",
+   "veste": null,
+   "fotos": [
+    {
+     "arq": "shorts-saia-melissa-d0oc0_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "shorts-saia-melissa-d0oc0_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "shorts-saia-melissa-d0oc0_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "shorts-saia-melissa-d0oc0_3.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 2,
+   "cores": [
+    {
+     "nome": "Vinho",
+     "foto": null
+    },
+    {
+     "nome": "Verde Menta",
+     "foto": null
+    },
+    {
+     "nome": "Cinza",
+     "foto": null
+    },
+    {
+     "nome": "Azul bebê",
+     "foto": 2
+    },
+    {
+     "nome": "Rosa",
+     "foto": null
+    },
+    {
+     "nome": "Marrom",
+     "foto": null
+    },
+    {
+     "nome": "Preto",
+     "foto": 0
+    }
+   ],
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "variacoes": [
+    {
+     "cor": "Vinho",
+     "tam": "P",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Verde Menta",
+     "tam": "P",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Cinza",
+     "tam": "P",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": "P",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Rosa",
+     "tam": "P",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "P",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": "P",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Verde Menta",
+     "tam": "M",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Cinza",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Rosa",
+     "tam": "M",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "M",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": "M",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Verde Menta",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Cinza",
+     "tam": "G",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": "G",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Rosa",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "G",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": "G",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": "GG",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Verde Menta",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Cinza",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Azul bebê",
+     "tam": "GG",
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Rosa",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": "GG",
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Preto",
+     "tam": "GG",
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 34
+  },
+  {
+   "slug": "vestido-em-trico-modal-px7hy",
+   "nome": "Vestido em tricô modal",
+   "categoria": "Vestidos",
+   "preco": 14999,
+   "de": null,
+   "descricao": "Vestido em tricô modal\nTecido em tricô de alta qualidade\nDisponível no TAM U | Serve do 36 ao 46",
+   "veste": "36 ao 46",
+   "fotos": [
+    {
+     "arq": "vestido-em-trico-modal-px7hy_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "vestido-em-trico-modal-px7hy_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "vestido-em-trico-modal-px7hy_2.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "vestido-em-trico-modal-px7hy_3.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "vestido-em-trico-modal-px7hy_4.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 3,
+   "cores": [
+    {
+     "nome": "Preto",
+     "foto": 3
+    },
+    {
+     "nome": "Marrom",
+     "foto": 0
+    },
+    {
+     "nome": "Vinho",
+     "foto": null
+    },
+    {
+     "nome": "Verde Menta",
+     "foto": null
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    },
+    {
+     "cor": "Marrom",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Vinho",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    },
+    {
+     "cor": "Verde Menta",
+     "tam": null,
+     "estado": "esgotou",
+     "preco": null
+    }
+   ],
+   "ordem": 35
+  },
+  {
+   "slug": "vestido-rafaella-2s0n2",
+   "nome": "Vestido Rafaella",
+   "categoria": "Vestidos",
+   "preco": 8999,
+   "de": 11999,
+   "descricao": "Vestido Rafaella\nTAM U | Veste do 36 ao 42\nTecido em suplex de alta qualidade",
+   "veste": "36 ao 42",
+   "fotos": [
+    {
+     "arq": "vestido-rafaella-2s0n2_0.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "vestido-rafaella-2s0n2_1.webp",
+     "foco": "50% 50%"
+    },
+    {
+     "arq": "vestido-rafaella-2s0n2_2.webp",
+     "foco": "50% 50%"
+    }
+   ],
+   "capa": 2,
+   "cores": [
+    {
+     "nome": "Preto",
+     "foto": 2
+    }
+   ],
+   "tamanhos": [],
+   "variacoes": [
+    {
+     "cor": "Preto",
+     "tam": null,
+     "estado": "ultima",
+     "preco": null
+    }
+   ],
+   "ordem": 36
+  }
+ ]
+}
