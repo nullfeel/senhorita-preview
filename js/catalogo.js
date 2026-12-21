@@ -16,6 +16,8 @@ export const ordenarTamanhos = lista => [...lista].sort((a, b) => {
 export const real = centavos =>
   (centavos / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }).replace(/\u00a0/g, ' ');
 
+// o que o painel escondeu ou mandou para a lixeira não aparece no site
+export const paraOSite = catalogo => ({ ...catalogo, pecas: catalogo.pecas.filter(p => p.ativa !== false && !p.apagada) });
 export const achar = (pecas, slug) => pecas.find(p => p.slug === slug);
 export const temPeca = peca => disponiveis(peca).length > 0;
 export const coresVivas = peca => unicos(disponiveis(peca).map(v => v.cor).filter(Boolean));

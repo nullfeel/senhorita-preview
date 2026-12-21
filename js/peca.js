@@ -1,14 +1,21 @@
 import { $, $$, carregar, suave, anima } from './dados.js';
 import { achar, temPeca, podeEscolher, precoDe, fotoDaCor, filtrar } from './catalogo.js';
-import { esc, escolhaInicial, tamanhoUnico, precoHtml, opcoesHtml, acaoHtml } from './pagina.js';
+import { esc, escolhaInicial, tamanhoUnico, precoHtml, opcoesHtml, acaoHtml, corpoDaPeca } from './pagina.js';
 import { montarCasca } from './casca.js';
 import { iniciarSacola } from './sacola.js';
 import { cartao } from './cartao.js';
 
-const el = $('.pc');
+let el = $('.pc');
 const casca = montarCasca({ pagina: el ? 'peca' : 'nada' });
 const dados = await carregar().catch(() => null);
 casca.completar(dados);
+// no modo de teste a página vem do que a dona salvou: peça nova, mudada, escondida ou apagada
+if (dados?.teste) {
+  const slug = decodeURIComponent(location.pathname.match(/\/produtos\/([^/]+)\/?$/)?.[1] ?? ''), p = slug && achar(dados.catalogo.pecas, slug);
+  if (p) { $('main').innerHTML = corpoDaPeca(p, dados.catalogo.tons, dados.ajustes.lojas); document.body.classList.add('p-peca'); document.title = `${p.nome} | Senhorita`; }
+  else if (el) $('main').innerHTML = '<div class="parou"><h1>Não achamos esta página</h1><p>Se era o link de uma peça, ela pode ter saído da loja.</p><div class="bts"><a class="bt" href="/senhorita-preview/produtos/">Ver todas as peças</a><a class="bt claro" href="/senhorita-preview/">Ir ao início</a></div></div>';
+  el = $('.pc');
+}
 if (dados) {
   const { catalogo, ajustes } = dados, sacola = iniciarSacola(dados), peca = el && achar(catalogo.pecas, el.dataset.slug);
   if (peca) ligar(peca, catalogo, ajustes, sacola);

@@ -21,6 +21,11 @@ function iniciar({ catalogo, ajustes }) {
   const { pecas, tons } = catalogo, daLoja = x => ({ ...x, peca: achar(pecas, x.slug) });
   const img = (peca, n, alt = '', extra = ' loading="lazy"') => { const f = peca.fotos[n] ?? peca.fotos[peca.capa]; return `<img src="${fotoUrl(f)}" alt="${esc(alt)}" width="900" height="1200" style="object-position:${esc(f.foco)}"${extra}>`; };
 
+  // frase e foto da abertura, se a dona trocou no painel
+  const ab = ajustes.abertura;
+  if (ab?.frase) $('.palco h1').textContent = ab.frase;
+  if (ab?.botao) $('.palco .bt').textContent = ab.botao;
+  if (ab?.foto) { const u = fotoUrl(ab.foto); $('.palco source').srcset = u; $('.palco img').src = u; }
   abertura();
 
   $('.tipos ul').innerHTML = opcoesDeFiltro(pecas).categorias.map(c => {

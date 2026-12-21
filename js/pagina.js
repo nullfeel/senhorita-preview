@@ -4,7 +4,8 @@ import { linkZap } from './zap.js';
 
 export const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const caminho = peca => `/senhorita-preview/produtos/${peca.slug}/`;
-export const fotoUrl = f => `/senhorita-preview/img/pecas/${encodeURIComponent(f.arq)}`;
+// foto postada no modo de teste mora no aparelho; as outras, na pasta do site
+export const fotoUrl = f => globalThis.senhoritaFotos?.[f.arq] ?? `/senhorita-preview/img/pecas/${encodeURIComponent(f.arq)}`;
 const fora = 'target="_blank" rel="noopener"';
 
 const semAcento = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();

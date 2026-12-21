@@ -1,14 +1,29 @@
 // Único lugar que busca catálogo e ajustes. Na etapa do banco, só este arquivo muda.
+// Com o modo de teste do painel em uso, o que a dona salvou no aparelho vale no lugar dos arquivos.
+import { lerTeste, prepararFotos } from './demo.js';
+import { paraOSite } from './catalogo.js';
+
 // Internet pendurada conta como queda: passado o prazo, a página oferece tentar de novo.
+const doTeste = async nome => { try { const d = await lerTeste(nome); if (d) await prepararFotos(); return d; } catch { return undefined; } };
 const pega = async (nome, prazo) => {
+  const t = await doTeste(nome); if (t) return structuredClone(t);
   const r = await fetch(`/senhorita-preview/data/${nome}.json`, { cache: 'no-cache', signal: AbortSignal.timeout?.(prazo) });
   if (!r.ok) throw Error(`${nome}: ${r.status}`);
   return r.json();
 };
-export const carregarCatalogo = (prazo = 4000) => pega('catalogo', prazo);
+// o painel vê tudo; o site, só o que está à mostra
+export const carregarTudo = (prazo = 12000) => Promise.all([pega('catalogo', prazo), pega('ajustes', prazo)]).then(([catalogo, ajustes]) => ({ catalogo, ajustes }));
+export const carregarCatalogo = async (prazo = 4000) => paraOSite(await pega('catalogo', prazo));
 export async function carregar() {
   const [catalogo, ajustes] = await Promise.all([carregarCatalogo(12000), pega('ajustes', 12000)]);
-  return { catalogo, ajustes };
+  aplicarCores(ajustes);
+  return { catalogo, ajustes, teste: !!globalThis.senhoritaFotos };
+}
+// as cores que a dona escolheu no painel valem por cima das do base.css
+export function aplicarCores(ajustes) {
+  const c = ajustes?.cores; if (!c?.faixa) return;
+  for (const [k, v] of Object.entries(c)) if (k !== 'nome') document.documentElement.style.setProperty(`--${k}`, v);
+  document.querySelector('meta[name=theme-color]')?.setAttribute('content', c.faixa);
 }
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
