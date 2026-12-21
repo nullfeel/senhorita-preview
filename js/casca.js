@@ -18,8 +18,8 @@ export function montarCasca({ pagina, promocao = false }) {
 <nav class="pe5" aria-label="Atalhos"><a href="${a('#inicio', '/senhorita-preview/')}"${casa ? ' aria-current="true"' : ''}><i>${ic('<path d="M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z"/>')}</i>Início</a><a href="${pecas}"${aqui(lista && !promocao)}><i>${ic('<path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/>')}</i>Peças</a><a class="meio" href="#sacola"><span class="arco">${ic('<path d="M5 8h14l1 12H4zM9 8V7a3 3 0 0 1 6 0v1"/>')}</span>Sacola<span class="qt" data-n="0">0</span></a><a href="${ofertas}"${aqui(lista && promocao)}><i>${ic('<path d="M4 4h8l8.5 8.5-8 8L4 12zM8.2 8.2h.01"/>')}</i>Ofertas</a><a class="zap" href="${lojas}"><i>${ic(ZAP)}</i>WhatsApp</a></nav>`);
   // a peça entrou: a sacola dá um pulinho
   document.addEventListener('sacola:entrou', () => {
-    anima($('.arco'), [{ transform: 'none' }, { transform: 'translateY(-6px)', offset: .35 }, { transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.77,0,.175,1)' });
-    $$('.qt').forEach(q => anima(q, [{ transform: 'scale(1.3)' }, { transform: 'none' }], { duration: 260 }));
+    anima($('.arco'), [{ transform: 'none' }, { transform: 'translateY(-10px)', offset: .35 }, { transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.77,0,.175,1)' });
+    $$('.qt').forEach(q => anima(q, [{ transform: 'scale(1.45)' }, { transform: 'none' }], { duration: 360 }));
   });
   document.addEventListener('touchstart', () => {}, { passive: true }); // sem isto o iPhone não mostra o toque nos botões
   document.addEventListener('sacola:mudou', e => $$('.qt').forEach(q => { q.textContent = e.detail.quantidade; q.dataset.n = e.detail.quantidade; }));

@@ -1,4 +1,4 @@
-import { $, $$, carregar, parado, suave, assenta, anima } from './dados.js';
+import { $, $$, carregar, parado, suave, assenta, anima, pronta } from './dados.js';
 import { achar, temPeca, coresVivas, resumoTamanhos, fotoDaCor, filtrar, opcoesDeFiltro, precoDe, real } from './catalogo.js';
 import { esc, caminho, fotoUrl } from './pagina.js';
 import { montarCasca, semCatalogo } from './casca.js';
@@ -63,6 +63,7 @@ function iniciar({ catalogo, ajustes }) {
 
   iniciarSacola({ catalogo, ajustes });
   ondeEstou();
+  assentaFotos();
 
   function abertura(L) {
     const N = L.length, fi = $('.fila'), pa = $('.palavra'), ba = $('.dz'), ver = $('.barra .bt'), seta = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
@@ -90,10 +91,26 @@ function iniciar({ catalogo, ajustes }) {
     es.forEach((e, i) => e.addEventListener('click', v => { if (i !== onde()) { v.preventDefault(); vai(i); } }));
     // a entrada acontece uma vez por visita
     let nova = true; try { nova = !sessionStorage.getItem('senhorita.entrou'); sessionStorage.setItem('senhorita.entrou', '1'); } catch { /* aba anônima */ }
-    if (nova) [fi, pa, $('.barra')].forEach((e, i) => anima(e, [{ opacity: 0, transform: `translateY(${i ? 14 : 28}px)` }, { opacity: 1, transform: 'none' }], { duration: 520, delay: i * 80, fill: 'backwards' }));
-    pula(N); mostra(0); document.fonts.load('100px Belleza').then(mede);
+    pula(N); mostra(0);
+    if (nova) {
+      const entra = [fi, pa, $('.barra')].map((e, i) => anima(e, [{ opacity: 0, transform: `translateY(${i ? 24 : 44}px)` }, { opacity: 1, transform: 'none' }], { duration: 800, delay: i * 120, fill: 'backwards' })).filter(Boolean);
+      entra.forEach(a => a.pause()); pronta($('img', es[N])).then(() => entra.forEach(a => a.play()));
+    } document.fonts.load('100px Belleza').then(mede);
     let p0 = passo(); addEventListener('resize', () => { mede(); if (passo() === p0) return; p0 = passo(); pula(N + at); });
   }
+}
+
+// ao chegar em uma foto ela assenta na moldura, uma vez; nada fica escondido esperando a rolagem
+function assentaFotos() {
+  if (parado) return;
+  const olho = new IntersectionObserver(vistos => vistos.forEach(async ({ isIntersecting, target: e }) => {
+    if (!isIntersecting) return;
+    olho.unobserve(e); const i = $('img', e); if (i) await pronta(i);
+    e.assenta.play();
+  }), { threshold: .12 });
+  const poe = (e, alvo, transform) => { e.assenta = anima(alvo, [{ transform }, { transform: 'none' }], { duration: 900, fill: 'backwards' }); if (!e.assenta) return; e.assenta.pause(); olho.observe(e); };
+  $$('.tipos a,.novas .quadro').forEach(e => poe(e, $('img', e), 'scale(1.1)'));
+  $$('.esp6,.msg').forEach(e => poe(e, e, 'translateY(28px)'));
 }
 
 // barra do celular acende a parte em que a pessoa está

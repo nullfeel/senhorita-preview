@@ -4,8 +4,8 @@
 .esp5,.esp6{background:var(--moldura);box-shadow:0 14px 20px -12px #2a0615b0}
 .esp5{flex:0 0 var(--l);height:var(--h);scroll-snap-align:start;scroll-snap-stop:always;padding:clamp(5px,.9svh,9px);border-radius:50% 50% 10px 10px/37.5% 37.5% 10px 10px;transform:scale(.86);transform-origin:0 100%;transition:transform .45s var(--sai)}.esp5.on{transform:none}
 .esp5 img{border-radius:50% 50% 5px 5px/37.5% 37.5% 5px 5px}
-.palavra{grid-area:2/1;padding-left:var(--m);font:400 var(--fw,12vw)/1.24 var(--titulo);letter-spacing:-.03em;white-space:nowrap;transition:opacity .22s}
-.barra{grid-area:3/1;display:flex;flex-direction:column;align-items:start;gap:26px;padding:16px 0 0 var(--m)}.dz{transition:opacity .22s}.sai{opacity:0}
+.palavra{grid-area:2/1;padding-left:var(--m);font:400 var(--fw,12vw)/1.24 var(--titulo);letter-spacing:-.03em;white-space:nowrap;transition:opacity .22s,transform .3s var(--sai)}
+.barra{grid-area:3/1;display:flex;flex-direction:column;align-items:start;gap:26px;padding:16px 0 0 var(--m)}.dz{transition:opacity .22s,transform .3s var(--sai)}.sai{opacity:0;transform:translateY(12px)}
 .barra h1{font-size:34px}.barra .pr{font-size:24px;margin-top:4px}.tem{display:flex;gap:10px;align-items:center;margin-top:14px;font-size:18px}.tem .pts{flex-wrap:nowrap;margin:0}.tem .pts i{box-shadow:0 0 0 1.5px var(--rosado)}.tem>span:last-child{white-space:nowrap}
 .barra .bt{flex:none;min-height:60px;padding:0 40px;font-size:18px;background:var(--rosado);color:var(--vinho)}
 .seta{grid-area:4/1;align-self:end;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1.5px currentColor;transition:transform .16s var(--sai),background-color .2s}.seta:active{transform:scale(.97)}
@@ -54,10 +54,12 @@
   .tipos ul{grid-template-columns:repeat(3,minmax(0,1fr))}.tipos li:first-child a{aspect-ratio:3/1.2}.tipos li:first-child img{object-position:50% 26%}
   .lj li{grid-template-rows:1fr auto}.esp6{grid-row:1/3}.on6{align-self:end}.ac6{grid-column:2;align-items:start}.copia{align-self:start}}
 @media(max-width:700px){
-  .palco{--t:74px;padding-bottom:22px}.seta{top:calc(var(--t) + var(--h)/2 - 24px);width:48px;height:48px}.ant{left:8px}.pro{right:8px}
+  .palco{--t:74px;padding-bottom:22px}
+  /* no iPhone a página aparece atrás da barra do Safari: o vinho desce até a borda da tela, e o conteúdo fica onde estava */
+  @supports(-webkit-touch-callout:none){.palco{min-height:calc(100svh + 110px);padding-bottom:132px}}.seta{top:calc(var(--t) + var(--h)/2 - 24px);width:48px;height:48px}.ant{left:8px}.pro{right:8px}
   .barra{justify-content:space-between;gap:14px}.barra h1{font-size:22px}.barra .pr{font-size:19px}.barra .bt{padding:0 24px}
   .tx{padding:16px 16px 20px}.tx h3{font-size:23px}.tx b{font-size:28px;display:block}.tx .bt{padding:0 22px}}
-@media(max-width:700px) and (max-height:760px){.palco{--pf:12.5svh;padding-bottom:28px}.tem{gap:8px;font-size:16px;margin-top:4px}.tem .pts{gap:5px}.tem .pts i{width:14px;height:14px}.barra .bt{padding:0 18px}}
+@media(max-width:700px) and (max-height:760px){.palco{--pf:12.5svh;padding-bottom:28px}@supports(-webkit-touch-callout:none){.palco{padding-bottom:138px}}.tem{gap:8px;font-size:16px;margin-top:4px}.tem .pts{gap:5px}.tem .pts i{width:14px;height:14px}.barra .bt{padding:0 18px}}
 @media(hover:hover) and (pointer:fine){
   .barra .bt:hover,.tx .bt:hover{background:#fff;color:var(--vinho)}.seta:hover{background:var(--vinho-claro)}.copia:hover{text-decoration-thickness:2px}}
 @media(min-width:1001px) and (hover:hover){.tipos ul:hover li{flex-grow:.86}.tipos ul li:hover{flex-grow:1.9}}

@@ -20,5 +20,7 @@ export function assenta(vai) {
   de(); document.fonts.ready.then(de); if (document.readyState !== 'complete') addEventListener('load', () => setTimeout(de), { once: true });
 }
 // movimento curto feito pelo próprio navegador; quem desligou as animações no aparelho não vê nenhum
-export const anima = (e, quadros, tempo) => { if (e && !parado) e.animate?.(quadros, { easing: 'cubic-bezier(.23,1,.32,1)', ...tempo }); };
+export const anima = (e, quadros, tempo) => { if (e && !parado) return e.animate?.(quadros, { easing: 'cubic-bezier(.23,1,.32,1)', ...tempo }); };
+// a foto pronta para aparecer, ou o prazo vencido: movimento antes dela ninguém vê
+export const pronta = (img, prazo = 1200) => Promise.race([img.decode().catch(() => {}), new Promise(r => setTimeout(r, prazo))]);
 export const suave = parado ? 'instant' : 'smooth';
